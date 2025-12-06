@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Bảo mật Dữ liệu - Educare</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #004d99; /* Xanh đậm, gần với tông màu logo của bạn */
+            border-bottom: 2px solid #5cb85c; /* Xanh lá, gần với tông màu logo của bạn */
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #5cb85c;
+            margin-top: 25px;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+        strong {
+            color: #000;
+        }
+        em {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Chính sách Bảo mật Dữ liệu - Educare</h1>
+        <p><em>Phiên bản: [Ngày tháng năm hiện tại, ví dụ: 06/12/2025]</em></p>
+
+        <p>Chúng tôi tại <strong>Educare - Chăm sóc sức khỏe học đường</strong> cam kết bảo vệ quyền riêng tư và dữ liệu cá nhân của người dùng, bao gồm học sinh, phụ huynh và nhà trường. Chính sách Bảo mật này giải thích cách chúng tôi thu thập, sử dụng, tiết lộ và bảo vệ thông tin của bạn khi bạn sử dụng ứng dụng di động và các dịch vụ liên quan của chúng tôi.</p>
+        
+        <h2>1. Thông tin chúng tôi thu thập</h2>
+        <p>Chúng tôi thu thập thông tin để cung cấp và cải thiện dịch vụ chăm sóc sức khỏe học đường.</p>
+        <ul>
+            <li><strong>Thông tin Cá nhân (Được cung cấp bởi người dùng/nhà trường):</strong>
+                <ul>
+                    <li>Thông tin Định danh: Tên học sinh, lớp, tên phụ huynh, email, số điện thoại.</li>
+                    <li>Thông tin Sức khỏe (Dữ liệu Nhạy cảm): Chiều cao, cân nặng, tiền sử bệnh lý, hồ sơ tiêm chủng, kết quả khám sức khỏe định kỳ.</li>
+                </ul>
+            </li>
+            <li><strong>Dữ liệu Sử dụng (Tự động thu thập):</strong>
+                <ul>
+                    <li>Thông tin thiết bị: Loại thiết bị, hệ điều hành (iOS/Android), ID thiết bị.</li>
+                    <li>Dữ liệu hoạt động: Thời gian sử dụng ứng dụng, các tính năng được truy cập để phục vụ mục đích phân tích và cải tiến dịch vụ.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>2. Cách chúng tôi sử dụng thông tin</h2>
+        <p>Chúng tôi sử dụng thông tin thu thập được cho các mục đích sau:</p>
+        <ul>
+            <li>Cung cấp dịch vụ chăm sóc sức khỏe học đường cá nhân hóa và quản lý hồ sơ sức khỏe.</li>
+            <li>Theo dõi và phân tích xu hướng sức khỏe học sinh để đưa ra các cảnh báo và đề xuất kịp thời.</li>
+            <li>Cải thiện và phát triển các tính năng, nâng cao trải nghiệm người dùng của ứng dụng.</li>
+            <li>Liên lạc với phụ huynh/nhà trường về các vấn đề sức khỏe khẩn cấp hoặc định kỳ.</li>
+        </ul>
+
+        <h2>3. Chia sẻ và Tiết lộ Dữ liệu</h2>
+        <p>Chúng tôi cam kết bảo mật thông tin và không bán thông tin cá nhân của bạn cho bên thứ ba.</p>
+        <ul>
+            <li><strong>Chia sẻ nội bộ:</strong> Thông tin sức khỏe học sinh chỉ được chia sẻ với giáo viên quản lý, cán bộ y tế học đường và phụ huynh/người giám hộ hợp pháp, theo vai trò được cấp phép.</li>
+            <li><strong>Nhà cung cấp dịch vụ:</strong> Chúng tôi có thể sử dụng dịch vụ lưu trữ (ví dụ: Google Cloud/AWS) hoặc các công cụ phân tích bên thứ ba. Các bên này bị ràng buộc bởi các cam kết bảo mật nghiêm ngặt và chỉ được phép sử dụng dữ liệu cho mục đích cung cấp dịch vụ cho Educare.</li>
+            <li><strong>Yêu cầu pháp lý:</strong> Chúng tôi sẽ tiết lộ thông tin nếu pháp luật yêu cầu, theo lệnh của tòa án hoặc để bảo vệ quyền lợi, tài sản và sự an toàn của Educare và người dùng khác.</li>
+        </ul>
+        
+        <h2>4. Bảo mật Dữ liệu</h2>
+        <p>Chúng tôi áp dụng các biện pháp bảo mật kỹ thuật và tổ chức tiêu chuẩn ngành để bảo vệ dữ liệu nhạy cảm của bạn, bao gồm:</p>
+        <ul>
+            <li>Mã hóa dữ liệu trong quá trình truyền tải (SSL/TLS) và khi lưu trữ.</li>
+            <li>Kiểm soát truy cập nghiêm ngặt, đảm bảo chỉ những người có trách nhiệm mới có thể truy cập dữ liệu sức khỏe.</li>
+        </ul>
+
+        <h2>5. Quyền của Người dùng</h2>
+        <p>Người dùng (Phụ huynh/Người giám hộ) có quyền:</p>
+        <ul>
+            <li>Yêu cầu truy cập vào dữ liệu cá nhân của con mình.</li>
+            <li>Yêu cầu chỉnh sửa hoặc cập nhật dữ liệu nếu phát hiện sai sót.</li>
+            <li>Yêu cầu xóa dữ liệu, tùy thuộc vào các yêu cầu lưu trữ theo quy định pháp luật hiện hành.</li>
+        </ul>
+
+        <h2>6. Thay đổi Chính sách Bảo mật</h2>
+        <p>Chúng tôi có thể cập nhật Chính sách Bảo mật này theo thời gian. Chúng tôi sẽ thông báo cho bạn về bất kỳ thay đổi nào bằng cách đăng Chính sách Bảo mật mới trên trang này và cập nhật ngày "Phiên bản" ở đầu trang.</p>
+
+        <h2>7. Liên hệ với chúng tôi</h2>
+        <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách Bảo mật này, vui lòng liên hệ với chúng tôi qua:</p>
+        <ul>
+            <li><strong>Email:</strong> <strong>[Email hỗ trợ của dự án Educare]</strong></li>
+            <li><strong>Địa chỉ:</strong> [Địa chỉ liên hệ nếu có, ví dụ: Tầng X, Tòa nhà Y, Quận Z, Thành phố A]</li>
+        </ul>
+    </div>
+</body>
+</html>
